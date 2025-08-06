@@ -1,0 +1,46 @@
+{
+  "collectionName": "components_blocks_heroes",
+  "info": {
+    "displayName": "Hero"
+  },
+  "options": {},
+  "attributes": {
+    "tagEncabezado": {
+      "type": "component",
+      "component": "shared.tag",
+      "repeatable": false
+    },
+    "encabezado": {
+      "type": "string"
+    },
+    "frase": {
+      "type": "string"
+    },
+    "descripcion": {
+      "type": "string"
+    },
+    "links": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": true
+    },
+    "imagen": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "tagImagen": {
+      "type": "component",
+      "component": "shared.tag",
+      "repeatable": false
+    },
+    "tagsConfianza": {
+      "type": "component",
+      "component": "shared.tag",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
